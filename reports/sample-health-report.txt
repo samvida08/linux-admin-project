@@ -1,0 +1,77 @@
+================================
+ Linux Server Monitoring Report
+================================
+
+Date and Time:
+Wed Dec 16 22:32:17 IST 2026
+
+Hostname:
+LAPTOP-SH6IQ3N5
+
+CPU Usage:
+%Cpu(s):  2.0 us,  2.7 sy,  0.0 ni, 93.9 id,  0.0 wa,  0.0 hi,  1.4 si,  0.0 st 
+CPU Usage Percentage: 6%
+HEALTHY: CPU Usage Normal.
+
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.8G     0  1.8G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            1.8G  4.0K  1.8G   1% /mnt/wsl
+drivers         238G  155G   83G  66% /usr/lib/wsl/drivers
+/dev/sdd       1007G   10G  946G   2% /
+none            1.8G  148K  1.8G   1% /mnt/wslg
+none            1.8G     0  1.8G   0% /usr/lib/wsl/lib
+rootfs          1.8G  2.8M  1.8G   1% /init
+none            1.8G  988K  1.8G   1% /run
+none            1.8G     0  1.8G   0% /run/lock
+none            1.8G     0  1.8G   0% /run/shm
+none            1.8G  100K  1.8G   1% /mnt/wslg/versions.txt
+none            1.8G  100K  1.8G   1% /mnt/wslg/doc
+C:\             238G  155G   83G  66% /mnt/c
+D:\             238G  132G  107G  56% /mnt/d
+tmpfs           1.8G  4.9M  1.8G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           358M   12K  358M   1% /run/user/1000
+
+Disk Usage Alerts:
+HEALTHY: /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2 usage is 0%
+HEALTHY: /mnt/wsl usage is 1%
+HEALTHY: /usr/lib/wsl/drivers usage is 66%
+HEALTHY: / usage is 2%
+HEALTHY: /mnt/wslg usage is 1%
+HEALTHY: /usr/lib/wsl/lib usage is 0%
+HEALTHY: /init usage is 1%
+HEALTHY: /run usage is 1%
+HEALTHY: /run/lock usage is 0%
+HEALTHY: /run/shm usage is 0%
+HEALTHY: /mnt/wslg/versions.txt usage is 1%
+HEALTHY: /mnt/wslg/doc usage is 1%
+HEALTHY: /mnt/c usage is 66%
+HEALTHY: /mnt/d usage is 56%
+HEALTHY: /tmp usage is 1%
+HEALTHY: /run/credentials/systemd-journald.service usage is 0%
+HEALTHY: /run/credentials/systemd-resolved.service usage is 0%
+HEALTHY: /run/credentials/getty@tty1.service usage is 0%
+HEALTHY: /run/user/1000 usage is 1%
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       1.9Gi        32Mi       7.3Mi       1.6Gi       1.6Gi
+Swap:          1.0Gi       241Mi       782Mi
+RAM Usage Percentage: 55%
+HEALTHY: RAM Usage Normal.
+
+Top 5 CPU-consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        3789  9.3  6.9 1626040 252764 ?      Ssl  16:33  33:26 kube-apiserver --advertise-address=192.168.49.2 --allow-privileged=true --authorization-mode=Node,RBAC --client-ca-file=/var/lib/minikube/certs/ca.crt --enable-bootstrap-token-auth=true --etcd-cafile=/var/lib/minikube/certs/etcd/ca.crt --etcd-certfile=/var/lib/minikube/certs/apiserver-etcd-client.crt --etcd-keyfile=/var/lib/minikube/certs/apiserver-etcd-client.key --etcd-servers=https://127.0.0.1:2379 --kubelet-client-certificate=/var/lib/minikube/certs/apiserver-kubelet-client.crt --kubelet-client-key=/var/lib/minikube/certs/apiserver-kubelet-client.key --kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname --proxy-client-cert-file=/var/lib/minikube/certs/front-proxy-client.crt --proxy-client-key-file=/var/lib/minikube/certs/front-proxy-client.key --requestheader-allowed-names=front-proxy-client --requestheader-client-ca-file=/var/lib/minikube/certs/front-proxy-ca.crt --requestheader-extra-headers-prefix=X-Remote-Extra- --requestheader-group-headers=X-Remote-Group --requestheader-username-headers=X-Remote-User --secure-port=8443 --service-account-issuer=https://kubernetes.default.svc.cluster.local --service-account-key-file=/var/lib/minikube/certs/sa.pub --service-account-signing-key-file=/var/lib/minikube/certs/sa.key --service-cluster-ip-range=10.96.0.0/12 --tls-cert-file=/var/lib/minikube/certs/apiserver.crt --tls-private-key-file=/var/lib/minikube/certs/apiserver.key --enable-admission-plugins=NamespaceLifecycle,LimitRanger,ServiceAccount,DefaultStorageClass,DefaultTolerationSeconds,NodeRestriction,MutatingAdmissionWebhook,ValidatingAdmissionWebhook,ResourceQuota
+root        1306  9.0  2.1 1463556 78964 ?       Ssl  16:29  32:46 /usr/bin/cadvisor -logtostderr
+root        3795  5.1  1.5 11839620 57848 ?      Ssl  16:33  18:33 etcd --advertise-client-urls=https://192.168.49.2:2379 --cert-file=/var/lib/minikube/certs/etcd/server.crt --client-cert-auth=true --data-dir=/var/lib/minikube/etcd --feature-gates=InitialCorruptCheck=true --initial-advertise-peer-urls=https://192.168.49.2:2380 --initial-cluster=minikube=https://192.168.49.2:2380 --key-file=/var/lib/minikube/certs/etcd/server.key --listen-client-urls=https://127.0.0.1:2379,https://192.168.49.2:2379 --listen-metrics-urls=http://127.0.0.1:2381 --listen-peer-urls=https://192.168.49.2:2380 --name=minikube --peer-cert-file=/var/lib/minikube/certs/etcd/peer.crt --peer-client-cert-auth=true --peer-key-file=/var/lib/minikube/certs/etcd/peer.key --peer-trusted-ca-file=/var/lib/minikube/certs/etcd/ca.crt --snapshot-count=10000 --trusted-ca-file=/var/lib/minikube/certs/etcd/ca.crt --watch-progress-notify-interval=5s
+root        3326  4.8  1.7 2727896 64016 ?       Ssl  16:33  17:20 /var/lib/minikube/binaries/v1.37.0/kubelet --bootstrap-kubeconfig=/etc/kubernetes/bootstrap-kubelet.conf --config=/var/lib/kubelet/config.yaml --hostname-override=minikube --kubeconfig=/etc/kubernetes/kubelet.conf --node-ip=192.168.49.2
+root        3802  4.4  1.7 1407152 64128 ?       Ssl  16:33  15:47 kube-controller-manager --authentication-kubeconfig=/etc/kubernetes/controller-manager.conf --authorization-kubeconfig=/etc/kubernetes/controller-manager.conf --bind-address=127.0.0.1 --client-ca-file=/var/lib/minikube/certs/ca.crt --cluster-cidr=10.244.0.0/16 --cluster-name=mk --cluster-signing-cert-file=/var/lib/minikube/certs/ca.crt --cluster-signing-key-file=/var/lib/minikube/certs/ca.key --controllers=*,bootstrapsigner,tokencleaner --kubeconfig=/etc/kubernetes/controller-manager.conf --requestheader-client-ca-file=/var/lib/minikube/certs/front-proxy-ca.crt --root-ca-file=/var/lib/minikube/certs/ca.crt --service-account-private-key-file=/var/lib/minikube/certs/sa.key --service-cluster-ip-range=10.96.0.0/12 --use-service-account-credentials=true --allocate-node-cidrs=true --leader-elect=false
+
+System Uptime:
+ 22:32:18 up  6:03,  1 user,  load average: 0.68, 0.66, 0.68
+
+Monitoring completed successfully!

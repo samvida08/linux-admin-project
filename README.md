@@ -1,47 +1,60 @@
 # Linux Server Health Monitoring System
 
 ## Project Overview
-A Linux system administration project developed using Bash scripting and Cron automation to monitor system health and generate regular health reports.
+A Linux system administration project developed using Bash scripting and Cron automation to monitor system health, identify resource usage, and generate health reports automatically.
 
 ## Features
-- CPU usage monitoring with an 80% warning threshold.
+- CPU usage monitoring.
 - RAM usage monitoring with an 80% warning threshold.
 - Disk usage monitoring with an 80% warning threshold.
 - Top 5 CPU-consuming processes.
 - System hostname and uptime monitoring.
 - Automatic health report generation.
 - Daily scheduled execution using Cron.
-- Health reports stored in the logs directory.
+- Health report storage and log management.
 
 ## Technologies Used
 - Ubuntu Linux (WSL2)
 - Bash Shell Scripting
 - Cron
 - Linux Commands: `top`, `df`, `free`, `ps`, `uptime`, `awk`
+- Git and GitHub
 
 ## Project Structure
 
 ```text
 linux-admin-project/
 ├── monitor.sh
-├── logs/
-│   ├── application.log
-│   └── health-report-YYYY-MM-DD.txt
-├── backups/
-│   └── application.log
-└── company/
-    ├── backups/
-    ├── documents/
-    ├── logs/
-    └── scripts/
+├── README.md
+├── screenshots/
+│   ├── 01-monitoring-output.png
+│   ├── 02-health-report.png
+│   └── 03-system-information.png
+├── reports/
+│   └── sample-health-report.txt
+├── company/
+│   └── documents/
+│       └── company-info.txt
+└── logs/                 (local runtime logs)
 ```
+
+## Screenshots
+
+### 1. Monitoring Output
+![Monitoring Output](screenshots/01-monitoring-output.png)
+
+### 2. Generated Health Report
+![Health Report](screenshots/02-health-report.png)
+
+### 3. Linux System Information
+![System Information](screenshots/03-system-information.png)
 
 ## How to Run
 
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/samvida08/linux-admin-project.git
 ```
 
 Navigate into the project:
@@ -78,15 +91,13 @@ Check scheduled jobs:
 crontab -l
 ```
 
-## Output
+## Sample Health Report
 
-The script generates daily health reports in the `logs/` directory.
+A sample generated report is available here:
 
-Example:
+[View Sample Health Report](reports/sample-health-report.txt)
 
-`logs/health-report-2026-12-16.txt`
-
-Reports include CPU, RAM, disk usage, top processes and system uptime.
+The report includes disk usage alerts, memory statistics, top CPU-consuming processes, and system uptime.
 
 ## Learning Outcomes
 
@@ -96,6 +107,7 @@ Reports include CPU, RAM, disk usage, top processes and system uptime.
 - System resource monitoring.
 - Log and report management.
 - Linux troubleshooting.
+- Git and GitHub version control.
 
 ## Author
 
