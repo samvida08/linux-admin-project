@@ -1,0 +1,6 @@
+*.log
+*.log.*
+backups/
+company/logs/
+logs/
+company/documents/employee-records.txt
